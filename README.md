@@ -37,6 +37,12 @@ cd p2p-file-share
 
 
 4. Open [http://localhost:3000](http://localhost:3000) in two browser tabs or devices.
+<img width="459" height="650" alt="image" src="https://github.com/user-attachments/assets/e8e70b02-23ae-4dc6-92c3-cecec5fa26b2" />
+<img width="1365" height="651" alt="image" src="https://github.com/user-attachments/assets/580296db-e037-4e35-9a0e-9a59f5a865dd" />
+<img width="1365" height="652" alt="image" src="https://github.com/user-attachments/assets/462b1ecf-ec3d-45d4-a4bb-745bf4f7dc39" />
+<img width="1365" height="767" alt="image" src="https://github.com/user-attachments/assets/af4a0049-f992-427e-9c67-86ad1fb07c7d" />
+
+
 
 ### Usage
 
@@ -50,3 +56,4 @@ cd p2p-file-share
 
 
 Enjoy — transfer files peer-to-peer with no central storage! 🚀
+
