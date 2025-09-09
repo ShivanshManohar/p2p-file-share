@@ -1,0 +1,14 @@
+{
+  "name": "p2p-file-share",
+  "version": "1.0.0",
+  "description": "Peer-to-peer file sharing app using WebRTC & WebSockets",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "uuid": "^13.0.0",
+    "ws": "^8.18.3"
+  }
+}
